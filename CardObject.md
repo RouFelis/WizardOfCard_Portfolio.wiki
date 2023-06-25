@@ -2,7 +2,7 @@
 
 # 주요 특징 및 기능
 
-# GameObject 클래스
+## GameObject 클래스
 - Transform 이동, 카드 이미지 표시 등 기존 GameObject 관련 처리를 담당하는 클래스
 - CardObject는 Card의 데이터에 대해 알지 못하고 Card 데이터의 OnChange 이벤트 변경값만을 받아 처리
 - CardObject 별로 InstanceID를 부여
