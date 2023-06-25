@@ -148,7 +148,7 @@
 |특징|참여 전|1차 변경 후|2차 변경 후|
 |---|---|---|---|
 |Card 관련 작업|O|O|X|
-|GameObject 관련 작업|O|O|O|
+|GameObject 유형|GameObject|GameObject|UI|
 
 - 기존 Card 클래스에서 MonoBehaviour 관련 기능 분리
   - Card 클래스의 데이터 및 로직 변경 시 안정성 증가
