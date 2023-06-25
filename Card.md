@@ -213,7 +213,7 @@
   - Card 게임오브젝트 관련 스크립트 문제 해결
     - 카드 오브젝트 메모리 문제
     - 손패 이외의 장소에서 발동 가능한 효과 발동 문제
-  - 기존 GameObject 관련 처리는 [CardObject](https://github.com/RouFelis/WikiAndReadMe/wiki/CardObject)로 분리
+  - 기존 GameObject 관련 처리는 CardObject로 분리
 - CardActionNode 개별 효과 모듈을 조합하여 구현한 카드 효과
   - 공격, 회복, 강화 효과 부여 등 개별 모듈로 분리하여 재사용성 증가
   - 개별 클래스이므로 Card 클래스가 변경되어도 데이터 안정성 보장
