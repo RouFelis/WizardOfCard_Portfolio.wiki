@@ -9,7 +9,7 @@
 - Card 별로 InstanceID를 부여
     - IntanceID를 통하여 Card와 CardObject 간 연결 관리
 
-- ⚠ 현재 각 효과 별 데이터 값을 분리해 관리하여 데이터테이블과 완벽히 일치하지 않습니다. 추후 수정 예정입니다. ⚠
+- ⚠ 현재 각 효과 별 데이터 값을 분리해 관리 및 일부 기능 미구현으로 데이터테이블과 완벽히 일치하지 않습니다. 추후 수정 예정입니다. ⚠
 
 <details>
 <summary>Status</summary>
